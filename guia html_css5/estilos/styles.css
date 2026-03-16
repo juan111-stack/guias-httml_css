@@ -1,0 +1,28 @@
+ .Barra{
+    background-color: rgb(27, 27, 27);
+    padding: 16px;
+    font-size: 14px;
+ }
+ .Ejercicio{
+    border-radius: 25px;
+    background-color: red;
+    color: white;
+    padding: 4px 22px;
+    display: inline;
+    font-size:14px;
+    font-family:'Montserrat', sans-serif;
+    margin: 6px;
+
+ }
+ .contenido{
+    color: white;
+    display: inline;
+    font-family: monospace;
+ }
+ .Cuadro{
+    border: 2px solid black;
+    background-color: gray;
+    margin: 40px;
+    padding: 15px;
+    font-size: 18px;
+ }

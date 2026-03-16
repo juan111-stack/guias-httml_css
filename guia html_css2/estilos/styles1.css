@@ -1,0 +1,36 @@
+ .barra{
+
+    background-color: #0DAA48;
+    
+    padding: 14px;
+   
+ }
+ .ejercicio{
+  
+    border-radius: 25px;
+    font-size: 12px;
+    background-color: white;
+      color: #0DAA48;
+    padding: 4px 22px;
+    margin: 4px;
+    display: inline;
+    font-family:'Montserrat', sans-serif;
+  
+ }
+ .contenido{
+    color: white;
+    font-family: monospace;
+    display: inline;
+    
+
+ }
+ .CR7{
+    padding: 20px 54px;
+ }
+ h1{
+    font-size: 24px;
+ }
+  body{
+   margin: 0;
+   padding: 0;
+ }

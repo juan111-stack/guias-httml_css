@@ -1,0 +1,30 @@
+ .barra{
+    background-color: rgb(177, 22, 130);
+    padding: 16px;
+    font-size: 16px;
+    
+ }
+
+ .Ejercicio{
+    border-radius: 25px;
+    background-color: #f7d309;
+    padding: 4px  26px;
+    margin: 4px;
+   font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    display: inline;
+   
+ }
+ .contenido{
+    color: white;
+    font-family: monospace;
+    display: inline;
+    padding: 2px;
+ }
+ .Cr7{
+    padding: 2px 40px;
+ }
+ p{
+font-family: 'Times New Roman', Times, serif;
+font-size: 20px;
+ }

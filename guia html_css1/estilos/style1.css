@@ -1,0 +1,44 @@
+.barra{
+    background-color: rgb(26, 25, 25);
+    
+   
+     font-size: 16px;
+
+     padding: 16px;
+    
+}
+
+
+
+.ejercicio{
+    color: white;
+    background-color: red;
+    border-radius: 25px;
+   font-size: 12px;
+    font-family: 'Montserrat', sans-serif;
+    border-radius: 25px;
+    padding: 4px 22px;
+    margin: 4px;
+    
+    display: inline;
+    
+   
+ }
+ .texto{
+    color: white;
+    font-family: monospace;
+    display: inline;
+    padding: 0px;
+    font-size: 12px;
+    margin: 2px;
+    
+ }
+
+.contenido{
+    padding: 2px 36px;
+    margin: 12px;
+}
+ body{
+   margin: 0;
+   padding: 0;
+ }

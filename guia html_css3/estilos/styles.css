@@ -1,0 +1,35 @@
+.barra{
+    background-color: rgb(2, 2, 177);
+    padding: 14px;
+    
+}
+.Ejercicio{
+    border-radius: 25px;
+    font-size: 12px;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f0ba07;
+    padding:4px 22px;
+    margin:4px;
+    display: inline;
+}
+.MESSI{
+     color: white;
+     font-family: monospace;
+     display: inline;
+
+}
+ h1{
+    color: red;
+    font-size: 28px;
+ }
+ p{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+ }
+ .CR7{
+    padding: 30px  48px;
+ }
+ body{
+    margin:0px;
+    background-color: rgb(10, 240, 240);
+ }
